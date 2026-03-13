@@ -1,0 +1,3 @@
+,Accuracy,F1 (resistant),ROC-AUC
+Label Propagation,0.9397,0.827,0.9784
+Self-Training XGBoost,0.9278,0.8353,0.9864
